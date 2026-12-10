@@ -1,1 +1,16 @@
-
+[
+  {
+    "modid": "crystalhollowstriangulator",
+    "name": "Crystal Hollows Compass Triangulator",
+    "description": "Client-side two-reading compass triangulation helper for Minecraft 1.8.9.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["OpenAI"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
